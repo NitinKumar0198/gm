@@ -1,0 +1,25 @@
+{
+  "name": "growthmate-smma-website",
+  "version": "1.0.0",
+  "description": "Professional SMMA website for real estate business automation with glassmorphism design",
+  "author": "Growthmate",
+  "license": "MIT",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "serve-node": "npx http-server",
+    "build": "echo 'No build step required - website is ready to deploy!'",
+    "deploy": "echo 'Ready to deploy to Netlify, Vercel, or GitHub Pages'"
+  },
+  "keywords": [
+    "smma",
+    "real-estate",
+    "automation",
+    "website",
+    "glassmorphism",
+    "responsive"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/growthmate"
+  }
+}
